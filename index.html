@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="First Class Taxi Service with Potash - Professional, reliable rides anytime, anywhere. 24/7 service with experienced drivers.">
+    <title>First Class - Potash | Premium Taxi Service</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <img src="assets/logo.svg" alt="First Class Taxi with Potash" class="h-12 mr-3">
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#services" class="text-gray-700 hover:text-blue-600 transition" data-en="Services" data-he="שירותים">Services</a>
+                    <a href="#why-us" class="text-gray-700 hover:text-blue-600 transition" data-en="Why Us" data-he="למה אנחנו">Why Us</a>
+                    <a href="#pricing" class="text-gray-700 hover:text-blue-600 transition" data-en="Pricing" data-he="מחירים">Pricing</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 transition" data-en="Contact" data-he="צור קשר">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button id="langToggle" class="text-gray-700 hover:text-blue-600 transition text-sm font-medium" data-lang="en">עברית</button>
+                    <a href="tel:+1234567890" class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700 transition">
+                        <i class="fas fa-phone mr-2"></i>Book Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white pt-24 pb-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <h2 class="text-5xl md:text-6xl font-bold mb-6 leading-tight" data-en="First Class Rides,<br>Every Time" data-he="נסיעות בכיתה ראשונה,<br>כל פעם">
+                        First Class Rides,<br>
+                        <span class="text-yellow-300" data-en="Every Time" data-he="כל פעם">Every Time</span>
+                    </h2>
+                    <p class="text-xl mb-8 text-blue-100" data-en="Experience premium taxi service with Potash - Your trusted driver for safe, comfortable, and reliable transportation 24/7." data-he="חווה שירות מונית פרימיום עם פוטש - הנהג המוכר שלך לתחבורה בטוחה, נוחה ואמינה 24/7.">
+                        Experience premium taxi service with Potash - Your trusted driver for safe, comfortable, and reliable transportation 24/7.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="tel:+1234567890" class="pulse-phone bg-yellow-400 text-gray-900 px-8 py-4 rounded-full font-semibold text-lg hover:bg-yellow-300 transition text-center">
+                            <i class="fas fa-phone mr-2"></i>Call Now: (123) 456-7890
+                        </a>
+                        <a href="https://wa.me/1234567890" target="_blank" class="glass-effect text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-blue-600 transition text-center">
+                            <i class="fab fa-whatsapp mr-2"></i>WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="relative">
+                        <div class="glass-effect rounded-2xl p-8 text-center">
+                            <i class="fas fa-car text-9xl text-yellow-300 mb-4"></i>
+                            <p class="text-2xl font-semibold">Professional Service</p>
+                            <p class="text-blue-100 mt-2">Licensed & Insured</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="py-12 bg-white -mt-10 relative z-10">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover-lift">
+                    <i class="fas fa-clock text-4xl text-blue-600 mb-3"></i>
+                    <h3 class="text-3xl font-bold text-gray-900">24/7</h3>
+                    <p class="text-gray-600">Available</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover-lift">
+                    <i class="fas fa-shield-alt text-4xl text-blue-600 mb-3"></i>
+                    <h3 class="text-3xl font-bold text-gray-900">100%</h3>
+                    <p class="text-gray-600">Safe Rides</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover-lift">
+                    <i class="fas fa-star text-4xl text-yellow-500 mb-3"></i>
+                    <h3 class="text-3xl font-bold text-gray-900">5 Star</h3>
+                    <p class="text-gray-600">Service</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover-lift">
+                    <i class="fas fa-users text-4xl text-blue-600 mb-3"></i>
+                    <h3 class="text-3xl font-bold text-gray-900">1000+</h3>
+                    <p class="text-gray-600">Happy Clients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Services</h2>
+                <p class="text-xl text-gray-600">Professional transportation for every need</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-plane text-3xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Airport Transfers</h3>
+                    <p class="text-gray-600 mb-4">Reliable pickup and drop-off service to all major airports. Never miss a flight with our punctual service.</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Flight tracking</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Meet & greet service</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Luggage assistance</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-city text-3xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">City Rides</h3>
+                    <p class="text-gray-600 mb-4">Comfortable transportation anywhere in the city. Business meetings, shopping, or leisure trips.</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Door-to-door service</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Clean vehicles</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Professional driver</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-calendar-check text-3xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Hourly Rentals</h3>
+                    <p class="text-gray-600 mb-4">Need a driver for multiple stops? Book by the hour for maximum convenience and flexibility.</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Flexible scheduling</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Multiple destinations</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Cost-effective</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Why Choose First Class?</h2>
+                <p class="text-xl text-gray-600">Experience the difference with Potash</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center p-6">
+                    <div class="bg-gradient-to-br from-blue-500 to-blue-700 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-user-tie text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Experienced Driver</h3>
+                    <p class="text-gray-600">Potash brings years of professional driving experience and local knowledge.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="bg-gradient-to-br from-blue-500 to-blue-700 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shield-check text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Safe & Secure</h3>
+                    <p class="text-gray-600">Fully licensed, insured, and background-checked for your peace of mind.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="bg-gradient-to-br from-blue-500 to-blue-700 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-dollar-sign text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Fair Pricing</h3>
+                    <p class="text-gray-600">Transparent rates with no hidden fees. Premium service at competitive prices.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="bg-gradient-to-br from-blue-500 to-blue-700 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-sparkles text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Clean Vehicles</h3>
+                    <p class="text-gray-600">Immaculate, well-maintained vehicles sanitized before every ride.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Transparent Pricing</h2>
+                <p class="text-xl text-gray-600">No surprises, no hidden fees</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-2 border-gray-200 hover-lift">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Standard Ride</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold text-blue-600">$2.50</span>
+                        <span class="text-gray-600">/mile</span>
+                    </div>
+                    <ul class="space-y-3 text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Base fare: $5</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Up to 4 passengers</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Clean vehicle</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Professional service</li>
+                    </ul>
+                </div>
+                <div class="bg-gradient-to-br from-blue-600 to-blue-800 p-8 rounded-2xl shadow-xl text-white transform scale-105 hover-lift">
+                    <div class="bg-yellow-400 text-gray-900 text-sm font-bold px-4 py-1 rounded-full inline-block mb-4">MOST POPULAR</div>
+                    <h3 class="text-2xl font-bold mb-4">Airport Transfer</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold">$45</span>
+                        <span class="text-blue-100">flat rate</span>
+                    </div>
+                    <ul class="space-y-3">
+                        <li><i class="fas fa-check text-yellow-300 mr-2"></i>Flight tracking</li>
+                        <li><i class="fas fa-check text-yellow-300 mr-2"></i>Meet & greet</li>
+                        <li><i class="fas fa-check text-yellow-300 mr-2"></i>Luggage assistance</li>
+                        <li><i class="fas fa-check text-yellow-300 mr-2"></i>Wait time included</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-2 border-gray-200 hover-lift">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Hourly Rate</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold text-blue-600">$40</span>
+                        <span class="text-gray-600">/hour</span>
+                    </div>
+                    <ul class="space-y-3 text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Minimum 2 hours</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Multiple stops</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Flexible schedule</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Best value for tours</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="text-center text-gray-600 mt-8">*Prices may vary based on distance and time. Call for exact quote.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Book Your Ride</h2>
+                <p class="text-xl text-gray-600">Get in touch with Potash</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+                <div>
+                    <div class="bg-gradient-to-br from-blue-600 to-blue-800 rounded-2xl p-8 text-white h-full">
+                        <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <i class="fas fa-phone text-2xl text-yellow-300 mr-4 mt-1"></i>
+                                <div>
+                                    <p class="text-blue-100 text-sm">Call or Text</p>
+                                    <a href="tel:+1234567890" class="text-xl font-semibold hover:text-yellow-300 transition">(123) 456-7890</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fab fa-whatsapp text-2xl text-yellow-300 mr-4 mt-1"></i>
+                                <div>
+                                    <p class="text-blue-100 text-sm">WhatsApp</p>
+                                    <a href="https://wa.me/1234567890" target="_blank" class="text-xl font-semibold hover:text-yellow-300 transition">(123) 456-7890</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-envelope text-2xl text-yellow-300 mr-4 mt-1"></i>
+                                <div>
+                                    <p class="text-blue-100 text-sm">Email</p>
+                                    <a href="mailto:potash@firstclasstaxi.com" class="text-xl font-semibold hover:text-yellow-300 transition">potash@firstclasstaxi.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-clock text-2xl text-yellow-300 mr-4 mt-1"></i>
+                                <div>
+                                    <p class="text-blue-100 text-sm">Hours</p>
+                                    <p class="text-xl font-semibold">24/7 - Always Available</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8 pt-8 border-t border-blue-500">
+                            <p class="text-blue-100 mb-4">Follow Us</p>
+                            <div class="flex space-x-4">
+                                <a href="#" class="bg-white bg-opacity-20 w-10 h-10 rounded-full flex items-center justify-center hover:bg-opacity-30 transition">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="bg-white bg-opacity-20 w-10 h-10 rounded-full flex items-center justify-center hover:bg-opacity-30 transition">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="bg-white bg-opacity-20 w-10 h-10 rounded-full flex items-center justify-center hover:bg-opacity-30 transition">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <form class="space-y-6" id="contactForm">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Name</label>
+                            <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Phone</label>
+                            <input type="tel" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Your phone number">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Pickup Location</label>
+                            <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Where should we pick you up?">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Drop-off Location</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Where are you going?">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Date & Time</label>
+                            <input type="datetime-local" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Additional Notes</label>
+                            <textarea rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Any special requests?"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition">
+                            <i class="fas fa-paper-plane mr-2"></i>Request Booking
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-taxi text-blue-400 text-3xl mr-3"></i>
+                        <div>
+                            <h3 class="text-xl font-bold">First Class</h3>
+                            <p class="text-sm text-gray-400">with Potash</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">Your trusted partner for premium taxi service. Reliable, safe, and comfortable rides.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#services" class="hover:text-white transition">Services</a></li>
+                        <li><a href="#why-us" class="hover:text-white transition">Why Us</a></li>
+                        <li><a href="#pricing" class="hover:text-white transition">Pricing</a></li>
+                        <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Airport Transfers</li>
+                        <li>City Rides</li>
+                        <li>Hourly Rentals</li>
+                        <li>Corporate Travel</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i>(123) 456-7890</li>
+                        <li><i class="fas fa-envelope mr-2"></i>potash@firstclasstaxi.com</li>
+                        <li><i class="fas fa-clock mr-2"></i>24/7 Service</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 First Class Taxi Service with Potash. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

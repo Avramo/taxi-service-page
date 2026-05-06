@@ -1,0 +1,19 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="60" rx="8" fill="#1e3a8a"/>
+
+  <!-- Taxi icon -->
+  <g transform="translate(10, 15)">
+    <rect x="0" y="10" width="25" height="15" rx="2" fill="#ffffff"/>
+    <rect x="2" y="12" width="6" height="11" fill="#1e3a8a"/>
+    <rect x="10" y="12" width="6" height="11" fill="#1e3a8a"/>
+    <rect x="18" y="12" width="5" height="11" fill="#1e3a8a"/>
+    <circle cx="5" cy="27" r="3" fill="#333"/>
+    <circle cx="20" cy="27" r="3" fill="#333"/>
+    <rect x="8" y="5" width="9" height="5" rx="1" fill="#FFD700"/>
+  </g>
+
+  <!-- Text -->
+  <text x="45" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">First Class</text>
+  <text x="45" y="42" font-family="Arial, sans-serif" font-size="12" fill="#FFD700">with Potash</text>
+</svg>
