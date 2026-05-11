@@ -30,8 +30,12 @@ function goTo(index) {
 function initForm() {
   document.getElementById('contactForm')?.addEventListener('submit', (e) => {
     e.preventDefault();
-    alert('Thank you! We will contact you shortly.');
-    e.target.reset();
+    const form = e.target;
+    const [nameVal, phoneVal, dateVal, messageVal] = Array.from(form.querySelectorAll('input, textarea')).map(i => i.value);
+
+    const text = `New booking request\n\nName: ${nameVal}\nPhone: ${phoneVal}\nDate: ${dateVal}${messageVal ? `\nMessage: ${messageVal}` : ''}`;
+    window.open(`https://wa.me/972527611381?text=${encodeURIComponent(text)}`, '_blank');
+    form.reset();
   });
 }
 
