@@ -364,6 +364,20 @@ h1, h2, h3 { font-family: 'Cinzel', serif; }
   font-weight: 500;
 }
 
+.footer-credit {
+  margin-top: 1.25rem;
+  font-size: 0.78rem;
+  color: var(--border);
+}
+
+.footer-credit a {
+  color: var(--border);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-credit a:hover { color: var(--gold); }
+
 /* ── Floating Widgets ── */
 .widgets {
   position: fixed;
